@@ -1,0 +1,10 @@
+^C:\USERS\SALOKHIN_MA\DESKTOP\C++\CMAKE\TASK_2_PROJECT IS MORE COMPLICATED\BUILD\CMAKEFILES\1F75ABEF6EDE1526B74E4F869C1F829F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated" "-BC:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated/Build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated/Build/Shapes.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

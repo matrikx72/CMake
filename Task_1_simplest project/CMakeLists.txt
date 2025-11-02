@@ -1,0 +1,5 @@
+cmake_minimum_required (VERSION 4.0)
+project (My_first_cmake_project VERSION 0.1 LANGUAGES CXX)
+message (STATUS "Project name: " ${PROJECT_NAME})
+message (STATUS "Project version: " ${PROJECT_VERSION})
+add_executable(My_first_cmake_project src/my_first_cmake_program.cpp) 

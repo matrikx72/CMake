@@ -1,0 +1,3 @@
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated/Build/CMakeFiles/Shapes.dir
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated/Build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_2_project is more complicated/Build/CMakeFiles/ZERO_CHECK.dir

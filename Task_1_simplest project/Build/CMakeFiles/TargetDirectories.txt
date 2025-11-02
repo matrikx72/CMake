@@ -1,0 +1,3 @@
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_1_simplest project/Build/CMakeFiles/My_first_cmake_project.dir
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_1_simplest project/Build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Salokhin_MA/Desktop/C++/CMake/Task_1_simplest project/Build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Salokhin_MA\Desktop\C++\CMake\Task_2_project is more complicated\src\Quadrilateral.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Salokhin_MA\Desktop\C++\CMake\Task_2_project is more complicated\src\Shapes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Salokhin_MA\Desktop\C++\CMake\Task_2_project is more complicated\src\Source_figure.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Salokhin_MA\Desktop\C++\CMake\Task_2_project is more complicated\src\Triangle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Salokhin_MA\Desktop\C++\CMake\Task_2_project is more complicated\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{C4EF87C4-4AD0-3179-8EA0-9A7AA99A97F1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
